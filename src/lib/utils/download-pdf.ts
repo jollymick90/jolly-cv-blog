@@ -1,5 +1,6 @@
-export const CV_MAIN = '/cv-en-ott-michele-scarpa.pdf';
+export const CV_MAIN = '/cv_michele_scarpa-2026.pdf';
 export const CV_ATS  = '/cv_michele_scarpa_2026_ats.pdf';
+export const CV_OTT = '/cv-en-ott-michele-scarpa.pdf';
 
 function triggerDownload(url: string, filename: string) {
     const link = document.createElement('a');
@@ -11,7 +12,7 @@ function triggerDownload(url: string, filename: string) {
 }
 
 export function downloadCV() {
-    triggerDownload(CV_MAIN, 'Michele-Scarpa-CV-OTT-Connected-TV.pdf');
+    triggerDownload(CV_MAIN, 'Michele-Scarpa-CV-2026.pdf');
 }
 
 export function downloadCVAts() {

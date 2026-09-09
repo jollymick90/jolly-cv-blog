@@ -3,7 +3,7 @@
   import { Terminal, Monitor, Compass, Bot, MonitorPlay } from 'lucide-svelte';
   import Photos from '$lib/components/pages/home/Photos.svelte';
   import avatar from '$lib/img/photos/profilo-1-DSCF2646.webp';
-  import { downloadCV } from '$lib/utils/download-pdf';
+  import { CV_OTT, downloadCV } from '$lib/utils/download-pdf';
   import type { PageProps } from './$types';
 
   let { data }: PageProps = $props();
@@ -59,6 +59,15 @@
           >
             DOWNLOAD CV
           </button>
+          {#if lang === 'en'}
+            <a
+              href={CV_OTT}
+              download="Michele-Scarpa-CV-OTT-Connected-TV.pdf"
+              class="flex items-center gap-2 px-5 py-2.5 border border-tertiary text-tertiary font-label font-bold text-xs tracking-widest uppercase hover:bg-tertiary hover:text-on-tertiary transition-colors"
+            >
+              CONNECTED TV / OTT CV ↓
+            </a>
+          {/if}
         </div>
 
         <div class="grid grid-cols-3 gap-6 max-w-sm">
