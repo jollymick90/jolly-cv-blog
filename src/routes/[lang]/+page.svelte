@@ -213,8 +213,13 @@
             {exp.period}
           </div>
           <div class="py-6 px-0 md:px-8 bg-surface-container-low border-l-2 border-transparent group-hover:border-tertiary group-hover:bg-surface-container transition-all">
-            <div class="flex items-center gap-3 mb-2">
-              <span class="font-bold text-on-surface group-hover:text-tertiary transition-colors font-headline">{exp.company}</span>
+            <div class="flex items-start gap-3 mb-2">
+              <div>
+                <span class="font-bold text-on-surface group-hover:text-tertiary transition-colors font-headline">{exp.role ?? exp.company}</span>
+                {#if exp.role}
+                  <span class="block text-xs text-secondary/70 mt-0.5">{exp.company}</span>
+                {/if}
+              </div>
               <span class="text-[9px] font-label px-2 py-0.5 font-bold tracking-widest uppercase {exp.label === 'CURRENT' ? 'bg-tertiary text-on-tertiary' : 'border border-tertiary text-tertiary'}">{exp.label}</span>
             </div>
             <p class="text-sm text-secondary/80 max-w-3xl leading-relaxed font-body">{exp.description}</p>

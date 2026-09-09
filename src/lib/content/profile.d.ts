@@ -33,6 +33,7 @@ export interface ProfileExperience {
   period: string;
   label: string;
   company: string;
+  role?: string;
   description: string;
 }
 

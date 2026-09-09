@@ -4,11 +4,12 @@
   "bio": "Senior Software Engineer with 10+ years of experience building digital products across web, mobile, and connected devices. I combine component-based frontend architecture—especially React—with performance engineering, from Core Web Vitals and rendering profiling to Samsung Tizen OS, embedded Android, and constrained WebViews, alongside broader experience in GIS and AI-enabled systems.",
   "experiences": [
     {
-      "id": "startup-2026",
-      "period": "2026",
+      "id": "structural-tech-current",
+      "period": "2026–Present",
       "label": "CURRENT",
-      "company": "Startup Engineer",
-      "description": "Cloud infrastructure on AWS with Terraform. Advanced performance testing with k6. Full integration of voice chatbots powered by OpenAI APIs to improve B2C experience and processes."
+      "company": "Engineering Software (Structural Tech)",
+      "role": "Senior Frontend & Backend Engineer",
+      "description": "Driving full-stack architecture in a cross-functional, international engineering environment (English-first). Collaborating closely with domain specialists (civil & structural engineers) to translate complex physical monitoring requirements into modular Svelte web applications and robust backend services. Architecting access-controlled file workflows (S3, Keycloak, MariaDB), designing OpenAPI contracts, and leading rigorous QA across distributed micro-interfaces."
     },
     {
       "id": "almaviva-2022",

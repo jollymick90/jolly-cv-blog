@@ -50,8 +50,13 @@
           <div class="grid grid-cols-1 md:grid-cols-[120px_1fr] group">
             <div class="text-[10px] font-label py-6 opacity-40 group-hover:opacity-100 transition-opacity uppercase tracking-widest">{exp.period}</div>
             <div class="py-6 px-0 md:px-8 bg-surface-container-low border-l-2 border-transparent group-hover:border-tertiary group-hover:bg-surface-container transition-all">
-              <div class="flex items-center gap-2 mb-1">
-                <h4 class="font-bold text-on-surface font-headline">{exp.company}</h4>
+              <div class="flex items-start gap-2 mb-1">
+                <div>
+                  <h4 class="font-bold text-on-surface font-headline">{exp.role ?? exp.company}</h4>
+                  {#if exp.role}
+                    <p class="text-xs text-secondary/70 mt-0.5">{exp.company}</p>
+                  {/if}
+                </div>
                 <span class="text-[9px] font-label px-2 py-0.5 bg-surface-container-highest text-secondary font-bold tracking-widest">{exp.label}</span>
               </div>
               <p class="text-sm text-secondary leading-relaxed">{exp.description}</p>
