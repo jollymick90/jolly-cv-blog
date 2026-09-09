@@ -2,7 +2,13 @@
 import common from '$content/profile/common.json';
 import profileEn from '$content/profile/en.json';
 import profileIt from '$content/profile/it.json';
-import type { Profile, ProfileProject, ProfileCoreArea, ProjectStatus } from '$lib/content/profile';
+import type {
+  Profile,
+  ProfileProject,
+  ProfileCoreArea,
+  ProfileVideo,
+  ProjectStatus
+} from '$lib/content/profile';
 import type { LangAvailable } from '$lib/types';
 
 export function getProfile(lang: LangAvailable = 'en'): Profile {

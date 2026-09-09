@@ -1,7 +1,7 @@
 {
   "name": "Michele Scarpa",
   "role": "Senior Software Engineer & Solution Builder",
-  "bio": "10+ years of experience in architecting digital products. Specialized in GIS systems, AI automation, and legacy modernization. Combining engineering rigor with a rapid prototyping mindset.",
+  "bio": "Senior Software Engineer with 10+ years of experience building digital products across web, mobile, and connected devices. I combine component-based frontend architecture—especially React—with performance engineering, from Core Web Vitals and rendering profiling to Samsung Tizen OS, embedded Android, and constrained WebViews, alongside broader experience in GIS and AI-enabled systems.",
   "experiences": [
     {
       "id": "startup-2026",
@@ -26,10 +26,10 @@
     },
     {
       "id": "red-v",
-      "period": "2015–2019",
+      "period": "2015–2021",
       "label": "FULLSTACK",
       "company": "Red-V / Ennova Research",
-      "description": "Engineered a complete IoT ecosystem for 500+ active professional digital signage installations, managing the full stack from firmware to cloud."
+      "description": "Engineered a Digital Signage and Connected TV ecosystem for 500+ active professional installations, including Samsung Tizen OS players, constrained WebViews, embedded Android, and supporting web platforms."
     }
   ],
   "coreAreas": [
@@ -52,9 +52,9 @@
     },
     {
       "id": "digital-signage",
-      "title": "Digital Signage Ecosystem",
-      "description": "Full-stack IoT ecosystem for professional installations, managing everything from hardware to browser.",
-      "metrics": ["500+ active installations", "Real-time synchronization", "Hardware-to-Cloud full ownership"]
+      "title": "Enterprise Digital Signage & Connected TV Engine",
+      "description": "Multimedia player engineered for 500+ retail and public-transport installations across Samsung Tizen displays, WebViews, and embedded Android devices.",
+      "metrics": ["500+ active installations", "24/7 continuous operation", "Offline-first media delivery"]
     }
   ],
   "community": [

@@ -1,7 +1,7 @@
 {
   "name": "Michele Scarpa",
   "role": "Senior Software Engineer & Solution Builder",
-  "bio": "Oltre 10 anni di esperienza nella progettazione di prodotti digitali. Specializzato in sistemi GIS, automazione AI e modernizzazione di architetture legacy. Unisco rigore ingegneristico e rapid prototyping.",
+  "bio": "Senior Software Engineer con oltre 10 anni di esperienza nello sviluppo di prodotti digitali per web, mobile e dispositivi connessi. Unisco architetture frontend a componenti—con particolare esperienza in React—e performance engineering: Core Web Vitals, profiling del rendering, Samsung Tizen OS, Android embedded e WebView su hardware a risorse limitate, oltre a sistemi GIS e soluzioni abilitate dall’AI.",
   "experiences": [
     {
       "id": "startup-2026",
@@ -29,7 +29,7 @@
       "period": "2015–2021",
       "label": "FULLSTACK",
       "company": "Red-V / Ennova Research",
-      "description": "Sviluppo di un ecosistema IoT completo per oltre 500 installazioni professionali di digital signage, curando l'intera catena dal firmware al cloud."
+      "description": "Sviluppo di un ecosistema Digital Signage e Connected TV per oltre 500 installazioni professionali, inclusi player Samsung Tizen OS, WebView su hardware limitato, Android embedded e piattaforme web di supporto."
     }
   ],
   "coreAreas": [
@@ -52,9 +52,9 @@
     },
     {
       "id": "digital-signage",
-      "title": "Ecosistema Digital Signage",
-      "description": "Ecosistema IoT full-stack per installazioni professionali, dalla gestione hardware al browser.",
-      "metrics": ["500+ installazioni attive", "Sincronizzazione real-time", "Ownership completa hardware-to-cloud"]
+      "title": "Enterprise Digital Signage & Connected TV Engine",
+      "description": "Player multimediale sviluppato per oltre 500 installazioni retail e trasporti su monitor Samsung Tizen, WebView e dispositivi Android embedded.",
+      "metrics": ["500+ installazioni attive", "Operatività continuativa H24", "Distribuzione media offline-first"]
     }
   ],
   "community": [

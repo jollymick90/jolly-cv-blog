@@ -1,7 +1,7 @@
 ---
 title: "Frontend Roadmap: Beginning Dilemma"
 date: "2024-11-16"
-description: "Ti sei mai chiesto quale sia la differenza tra Angular, React, Vue e Svelte? Quale dovrei scegliere per iniziare la mia carriera?"
+description: "Un confronto pratico tra React, Svelte e Angular attraverso modelli a componenti, performance di rendering e Core Web Vitals misurati con gli strumenti di profiling del browser."
 ---
 
 # **Frontend Roadmap: Beginning Dilemma**
@@ -77,4 +77,16 @@ Da qui, ho individuato tre ingredienti fondamentali per scegliere il framework g
 2) Disporre di criteri di confronto
 
 3) Testarli direttamente
-                    
+
+## Confrontare i Framework Attraverso le Misurazioni
+
+Il talk trasforma il “pick a framework” in una decisione ingegneristica, non in una gara di popolarità. React, Svelte e Angular vengono confrontati considerando architettura a componenti, modello di aggiornamento, developer experience e quantità di lavoro trasferita al browser.
+
+Il confronto pratico utilizza lo stesso scenario applicativo nei diversi framework e osserva il comportamento del rendering con Lighthouse e Chrome DevTools. La valutazione comprende:
+
+- **LCP (Largest Contentful Paint)** per analizzare le prestazioni di caricamento;
+- **INP (Interaction to Next Paint)** per misurare la reattività alle interazioni;
+- **CLS (Cumulative Layout Shift)** per verificare la stabilità visiva;
+- profili di rendering per individuare aggiornamenti ripetuti, long task e frame drop.
+
+L'obiettivo non è dichiarare un vincitore universale, ma mostrare come component design, comportamento del runtime, strategia di bundling e hardware target influenzino la scelta più adatta a un prodotto.

@@ -1,7 +1,7 @@
 ---
 title: "Frontend Roadmap: Beginning Dilemma"
 date: "2024-11-16"
-description: "Have you ever asked yourself which are the differences between Angular, React, Vue e Svelte?"
+description: "A practical comparison of React, Svelte, and Angular through component models, rendering performance, and Core Web Vitals measured with browser profiling tools."
 ---
 
 # **Frontend Roadmap: Beginning Dilemma**
@@ -89,3 +89,16 @@ Having a clear overview of the available frameworks
 Defining comparison criteria
 
 Testing them directly
+
+## Comparing Frameworks Through Measurement
+
+The talk turns “pick a framework” into an engineering decision rather than a popularity contest. React, Svelte, and Angular are compared through their component architecture, update model, developer experience, and the amount of work each approach moves into the browser.
+
+The practical comparison uses the same application scenario across the frameworks, then observes rendering behaviour with Lighthouse and Chrome DevTools. The evaluation includes:
+
+- **LCP (Largest Contentful Paint)** to assess loading performance;
+- **INP (Interaction to Next Paint)** to assess responsiveness under interaction;
+- **CLS (Cumulative Layout Shift)** to assess visual stability;
+- rendering profiles to identify repeated updates, long tasks, and frame drops.
+
+The purpose is not to declare one universal winner. It is to show how component design, runtime behaviour, bundle strategy, and target hardware influence the right choice for a product.

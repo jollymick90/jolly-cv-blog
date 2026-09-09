@@ -35,8 +35,22 @@
       "id": "digital-signage",
       "slug": "digital-signage",
       "status": "LIVE",
-      "tags": ["IoT", "REAL-TIME", "HARDWARE"],
-      "tech": ["Vue.js", "Node.js", "Android/Kotlin", "IoT"]
+      "tags": [
+        "Samsung Tizen OS",
+        "Connected TV",
+        "React / JavaScript",
+        "WebViews",
+        "Performance & Profiling",
+        "Android Embedded"
+      ],
+      "tech": [
+        "React / JavaScript",
+        "Samsung Tizen OS",
+        "WebViews",
+        "Android / Kotlin",
+        "Media caching",
+        "Performance profiling"
+      ]
     }
   ],
   "coreAreas": [
