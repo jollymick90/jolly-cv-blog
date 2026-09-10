@@ -53,15 +53,15 @@
   "projects": [
     {
       "id": "ai-engine",
-      "title": "Motore Decisionale AI-Driven",
-      "description": "Sistema complesso basato su TDD sviluppato in solitaria, sostituendo il lavoro di un team da 4 persone tramite workflow agentici.",
-      "metrics": ["Velocità di sviluppo +300%", "Copertura test 100% (TDD)", "Lavoro di 4 persone gestito in solitaria"]
+      "title": "Motore per workflow assistiti dall'AI",
+      "description": "Un sistema modulare che combina passaggi assistiti da LLM, automazioni deterministiche e revisione umana in workflow manutenibili.",
+      "metrics": ["Workflow modulari", "Sviluppo test-driven", "Output revisionati da persone"]
     },
     {
-      "id": "gis-almaviva",
-      "title": "Sistemi GIS Big Data",
-      "description": "Architetture geospaziali per la Pubblica Amministrazione con latenza inferiore a 200ms su scala enterprise.",
-      "metrics": ["5M+ punti dati geospaziali", "Latenza <200ms", "Migliaia di dipendenti PA serviti"]
+      "id": "geospatial-platform",
+      "title": "Piattaforma geospaziale scalabile",
+      "description": "Una piattaforma web GIS per esplorare grandi dataset spaziali tramite mappe interattive, API sicure e query geospaziali ottimizzate.",
+      "metrics": ["Oltre 5 milioni di record geospaziali", "Query ottimizzate sotto i 200 ms", "Accesso ai dati basato sui ruoli"]
     },
     {
       "id": "digital-signage",

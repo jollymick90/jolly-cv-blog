@@ -8,6 +8,7 @@
 		"dev": "vite dev",
 		"build": "vite build",
 		"preview": "vite preview",
+		"test:projects": "node --test tests/project-routes.test.mjs",
 		"test:print": "node --test --test-concurrency=1 tests/profile-experience-data.test.mjs tests/print-routes.test.mjs",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",

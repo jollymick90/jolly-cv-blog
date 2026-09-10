@@ -53,15 +53,15 @@
   "projects": [
     {
       "id": "ai-engine",
-      "title": "AI-Driven Decision Engine",
-      "description": "Complex TDD-based system developed solo, replacing the output of a 4-person team via agentic AI workflows.",
-      "metrics": ["+300% development velocity", "100% Test Coverage (TDD)", "4-person workload handled solo"]
+      "title": "AI-Assisted Workflow Engine",
+      "description": "A modular system for combining LLM-assisted steps, deterministic automation, and human review in maintainable workflows.",
+      "metrics": ["Modular workflow design", "Test-driven delivery", "Human-reviewed outputs"]
     },
     {
-      "id": "gis-almaviva",
-      "title": "Big Data GIS Systems",
-      "description": "Geospatial architectures for Government projects, ensuring sub-200ms responsiveness at scale.",
-      "metrics": ["5M+ geospatial data points", "<200ms latency", "Thousands of Gov employees served"]
+      "id": "geospatial-platform",
+      "title": "Scalable Geospatial Data Platform",
+      "description": "A web GIS platform for exploring large spatial datasets through interactive maps, secure APIs, and optimized geospatial queries.",
+      "metrics": ["5M+ geospatial records", "Sub-200 ms optimized queries", "Role-based data access"]
     },
     {
       "id": "digital-signage",

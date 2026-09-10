@@ -82,8 +82,8 @@
       "tech": ["TypeScript", "AI Agents", "n8n", "TDD"]
     },
     {
-      "id": "gis-almaviva",
-      "slug": "gis-almaviva",
+      "id": "geospatial-platform",
+      "slug": "geospatial-platform",
       "status": "LIVE",
       "tags": ["GIS", "POSTGIS", "BIG DATA"],
       "tech": ["PostGIS", "GeoServer", "Spring Boot", "React"]
