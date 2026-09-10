@@ -12,7 +12,7 @@ export function profileToResume(profile: Profile): IResume {
     presentation: profile.bio,
     contact: {
       email: profile.contact.email,
-      showPhone: false,
+      showPhone: true,
       phone: profile.contact.phone,
       address: {
         showStreet: false,
@@ -37,18 +37,34 @@ export function profileToResume(profile: Profile): IResume {
       type: 'work' as const,
       date: e.period,
       companyName: e.company,
-      role: e.label,
+      role: e.role,
       description: e.description,
       longDescription: e.description,
-      dateStart: e.period,
-      dateEnd: '',
-      dateStartTime: e.period,
-      dateEndTime: null,
-      skillAquiredList: []
+      dateStart: e.startDate,
+      dateEnd: e.endDate ?? 'Present',
+      dateStartTime: e.startDate,
+      dateEndTime: e.endDate,
+      experiencesList: e.bullets,
+      experiencesListShort: e.bullets.slice(0, 3),
+      metrics: e.metrics,
+      skillAquiredList: e.tags.map((name) => ({ name }))
     })),
-    mainSkills: profile.stack.slice(0, 5).map(s => ({ name: s })),
-    skills: [],
-    social: []
+    mainSkills: profile.stack.map(s => ({ name: s })),
+    skills: profile.stack.map((name) => ({ name, level: 100, levelTag: 'high' as const })),
+    social: [
+      {
+        icon: 'LinkedInIcon' as const,
+        href: profile.contact.linkedin,
+        ariaLabel: 'LinkedIn profile',
+        enable: true
+      },
+      {
+        icon: 'GitHubIcon' as const,
+        href: profile.contact.github,
+        ariaLabel: 'GitHub profile',
+        enable: true
+      }
+    ]
   };
 }
 

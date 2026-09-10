@@ -67,6 +67,7 @@ export type ExperiencesEvent = {
     experiencesList?: string[],
     skillAquiredList: SkillAquired[],
     experiencesListShort?: string[]
+    metrics?: string[];
     hideForPrintable?: boolean;
 } & TimelineEvent;
 

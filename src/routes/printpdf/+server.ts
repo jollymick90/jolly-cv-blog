@@ -1,118 +1,62 @@
+import chromium from '@sparticuz/chromium';
 import puppeteer from 'puppeteer';
-// import chromium from '@sparticuz/chromium';
-import { existsSync } from 'fs';
-import path from 'path';
-import fs from 'fs/promises';
+import puppeteerCore from 'puppeteer-core';
+import type { RequestHandler } from './$types';
 
-export async function GET({ request }) {
-  const { url, lang, mode } = await extractUrlRequest(request);
+type PrintLanguage = 'en' | 'it';
+type PrintMode = 'short' | 'full';
 
-  const resultNameFile = `cv_michele_scarpa_${lang}`;
-  const headerResponse = {
-    headers: {
-      'Content-Type': 'application/pdf',
-      'Content-Disposition': `attachment; filename="${resultNameFile}.pdf"`,
-    }
-  }
-  console.log("call ", url)
+function getPrintOptions(url: URL) {
+  const lang: PrintLanguage = url.searchParams.get('lang') === 'it' ? 'it' : 'en';
+  const mode: PrintMode = url.searchParams.get('mode') === 'full' ? 'full' : 'short';
+  const baseUrl = process.env.PUBLIC_BASE_URL ?? url.origin;
+  const pathname = `/${lang}/print${mode === 'full' ? '/full' : ''}`;
 
-  const fileName = `cv-${lang}-${mode}-michele-scarpa.pdf`;
-  // const pdfFilePath = path.resolve('static/generated', fileName);
-  const pdfFilePath = path.resolve('static', fileName);
-
-  // if (existsSync(pdfFilePath)) {
-  //   const cachedPdf = await fs.readFile(pdfFilePath);
-  //   console.log('[Cache hit] Serving cached PDF:', fileName);
-  //   return new Response(cachedPdf, headerResponse);
-  // }
-
-  const browser = await getBrowser(url);
-  if (browser) {
-    const page = await browser.newPage();
-
-    await page.goto(url);
-    const pdfBuffer = await page.pdf({ format: 'A4' });
-
-    await browser.close();
-
-    await fs.mkdir(path.dirname(pdfFilePath), { recursive: true });
-    await fs.writeFile(pdfFilePath, pdfBuffer);
-    return new Response(pdfBuffer, headerResponse);
-  } else {
-    const cvFileName = `${lang}_michele_scarpa_cv.pdf`;
-    const cvFilePath = path.resolve('static', cvFileName);
-    const cachedPdf = await fs.readFile(cvFilePath);
-    return new Response(cachedPdf, headerResponse);
-  }
-
-
-
-
+  return {
+    filename: `cv-${lang}-${mode}-michele-scarpa.pdf`,
+    printUrl: new URL(pathname, baseUrl).toString()
+  };
 }
 
+async function launchBrowser() {
+  if (process.env.VERCEL) {
+    return puppeteerCore.launch({
+      args: chromium.args,
+      executablePath: await chromium.executablePath(),
+      headless: true
+    });
+  }
 
-async function getBrowser(url: string) {
-  let browser = null;
+  return puppeteer.launch({ args: ['--no-sandbox'], headless: true });
+}
+
+export const GET: RequestHandler = async ({ url }) => {
+  const { filename, printUrl } = getPrintOptions(url);
+  const browser = await launchBrowser();
 
   try {
-    browser = await puppeteer.launch({ args: ['--no-sandbox'] });
     const page = await browser.newPage();
+    const response = await page.goto(printUrl, { waitUntil: 'networkidle0' });
 
-    await page.goto(url);
-  } catch (error) {
-  }
-
-  // try {
-  //   browser = await puppeteer.launch({
-  //     args: [...chromium.args],
-  //     // defaultViewport: chromium.defaultViewport,
-  //     executablePath: await chromium.executablePath(),
-  //     // headless: chromium.headless,
-  //     // ignoreHTTPSErrors: true,
-  //   });
-
-  //   let page = await browser.newPage();
-
-  //   await page.goto('https://example.com');
-
-  //   await page.title();
-  // } catch (error) {
-  //   console.error("error page", error);
-  //   browser = null;
-  // } finally {
-  //   if (browser !== null) {
-  //     await browser.close();
-  //   }
-  // }
-  return browser;
-}
-
-async function extractUrlRequest(request: any) {
-  console.log("request", request.url);
-  let lang = 'en';
-  let mode = 'short';
-  const paramsSplitted = request.url.split('?');
-
-  if (paramsSplitted.length > 0) {
-    const listParams = paramsSplitted[1].split('&');
-    for (const fullParam of listParams) {
-      const key = fullParam.split('=')[0];
-      const value = fullParam.split('=')[1];
-      if (key === 'lang' && (value === 'it' || value === 'en')) {
-        lang = value;
-        continue;
-      }
-
-      if (key === 'mode' && (value === 'short' || value === 'full')) {
-        mode = value;
-      }
+    if (!response?.ok()) {
+      return new Response(`Unable to render ${printUrl}`, { status: 502 });
     }
-  }
-  const baseUrl = process.env.PUBLIC_BASE_URL || 'http://localhost:5173';
-  let url = `${baseUrl}/${lang}/print`;
-  if (mode === 'full') {
-    url += '/full';
-  }
-  return { url, lang, mode };
-}
 
+    await page.emulateMediaType('print');
+    const pdf = await page.pdf({
+      format: 'A4',
+      printBackground: true,
+      preferCSSPageSize: true
+    });
+
+    return new Response(new Uint8Array(pdf), {
+      headers: {
+        'Content-Type': 'application/pdf',
+        'Content-Disposition': `attachment; filename="${filename}"`,
+        'Cache-Control': 'no-store'
+      }
+    });
+  } finally {
+    await browser.close();
+  }
+};

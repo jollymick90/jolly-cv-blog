@@ -220,7 +220,9 @@
                   <span class="block text-xs text-secondary/70 mt-0.5">{exp.company}</span>
                 {/if}
               </div>
-              <span class="text-[9px] font-label px-2 py-0.5 font-bold tracking-widest uppercase {exp.label === 'CURRENT' ? 'bg-tertiary text-on-tertiary' : 'border border-tertiary text-tertiary'}">{exp.label}</span>
+              {#if exp.current}
+                <span class="text-[9px] font-label px-2 py-0.5 font-bold tracking-widest uppercase bg-tertiary text-on-tertiary">CURRENT</span>
+              {/if}
             </div>
             <p class="text-sm text-secondary/80 max-w-3xl leading-relaxed font-body">{exp.description}</p>
           </div>

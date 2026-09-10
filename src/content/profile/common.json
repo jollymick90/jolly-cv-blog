@@ -7,14 +7,71 @@
     "linkedin": "https://linkedin.com/in/michele-scarpa-90-arco"
   },
   "stack": [
-    "TYPESCRIPT", "REACT / NEXT.JS", "POSTGIS", "SPRING BOOT",
-    "TERRAFORM", "DOCKER / KUBERNETES", "N8N / AI AGENTS",
-    "VUE.JS", "FLUTTER", "NODE.JS"
+    "TYPESCRIPT / JAVASCRIPT", "REACT / NEXT.JS", "SVELTE / SVELTEKIT",
+    "SAMSUNG TIZEN OS / CONNECTED TV", "WEBVIEWS / ANDROID EMBEDDED",
+    "WEB PERFORMANCE / CORE WEB VITALS", "REST / GRAPHQL / OPENAPI",
+    "AWS / TERRAFORM / KUBERNETES", "POSTGIS / SPRING BOOT"
   ],
   "certifications": [
     { "id": 3, "content": "AWS Certified Developer - Associate", "date": "December 2022" },
     { "id": 2, "content": "ISIPM Base - Istituto Italiano di Project Management", "date": "April 2022" },
     { "id": 1, "content": "Google Professional Data Engineering", "date": "March 2020" }
+  ],
+  "experiences": [
+    {
+      "id": "structural-tech-2026",
+      "slug": "structural-tech-monitoring",
+      "startDate": "2026-01-01",
+      "endDate": null,
+      "current": true,
+      "period": "2026 – Present",
+      "role": "Senior Full-Stack Engineer",
+      "company": "Structural Tech & Monitoring Platforms (NDA)",
+      "tags": [
+        "Svelte/SvelteKit",
+        "TypeScript",
+        "REST APIs & OpenAPI",
+        "AWS S3",
+        "Keycloak",
+        "MariaDB",
+        "RabbitMQ",
+        "k6 & Performance",
+        "Terraform"
+      ]
+    },
+    {
+      "id": "almaviva-2022",
+      "slug": "almaviva-enterprise-gis",
+      "startDate": "2022-09-01",
+      "endDate": "2025-12-31",
+      "current": false,
+      "period": "2022 – 2025",
+      "role": "Fullstack Developer",
+      "company": "Almaviva Digitaltec",
+      "tags": ["React", "Angular", "TypeScript", "GraphQL", "Spring Boot", "PostgreSQL/PostGIS", "AWS", "Kubernetes"]
+    },
+    {
+      "id": "viasat-greenext-2021",
+      "slug": "viasat-greenext-platforms",
+      "startDate": "2021-09-01",
+      "endDate": "2022-09-01",
+      "current": false,
+      "period": "2021 – 2022",
+      "role": "Front-End Developer",
+      "company": "Viasat - Greenext Technologies",
+      "tags": ["React", "Angular", "TypeScript", "Nx Monorepo", "GraphQL", "Kendo UI", "Syncfusion"]
+    },
+    {
+      "id": "red-v",
+      "slug": "digital-signage-connected-tv",
+      "startDate": "2015-09-01",
+      "endDate": "2021-09-01",
+      "current": false,
+      "period": "2015 – 2021",
+      "role": "Software Engineer",
+      "company": "Red-V / Ennova Research",
+      "tags": ["Samsung Tizen OS", "Connected TV", "JavaScript/TypeScript", "React", "WebViews", "Android", "Java", "Kotlin", "Node.js"]
+    }
   ],
   "projects": [
     {

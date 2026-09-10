@@ -6,6 +6,7 @@ import type {
   Profile,
   ProfileProject,
   ProfileCoreArea,
+  ProfileExperience,
   ProfileVideo,
   ProjectStatus
 } from '$lib/content/profile';
@@ -45,6 +46,16 @@ export function getProfile(lang: LangAvailable = 'en'): Profile {
     };
   });
 
+  const experiences: ProfileExperience[] = common.experiences.map((commonExperience) => {
+    const localizedExperience = localized.experiences.find((experience) => experience.id === commonExperience.id);
+    return {
+      ...commonExperience,
+      description: localizedExperience?.description ?? '',
+      bullets: localizedExperience?.bullets ?? [],
+      metrics: localizedExperience?.metrics ?? []
+    };
+  });
+
   return {
     contact: common.contact,
     stack: common.stack,
@@ -55,7 +66,7 @@ export function getProfile(lang: LangAvailable = 'en'): Profile {
     name: localized.name,
     role: localized.role,
     bio: localized.bio,
-    experiences: localized.experiences,
+    experiences,
     community: localized.community
   };
 }

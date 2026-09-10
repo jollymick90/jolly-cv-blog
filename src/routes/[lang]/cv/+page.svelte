@@ -57,7 +57,9 @@
                     <p class="text-xs text-secondary/70 mt-0.5">{exp.company}</p>
                   {/if}
                 </div>
-                <span class="text-[9px] font-label px-2 py-0.5 bg-surface-container-highest text-secondary font-bold tracking-widest">{exp.label}</span>
+                {#if exp.current}
+                  <span class="text-[9px] font-label px-2 py-0.5 bg-surface-container-highest text-secondary font-bold tracking-widest">CURRENT</span>
+                {/if}
               </div>
               <p class="text-sm text-secondary leading-relaxed">{exp.description}</p>
             </div>

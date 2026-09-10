@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { downloadCVAts } from '$lib/utils/download-pdf';
+  import { downloadCVAts, downloadCVAtsTV } from '$lib/utils/download-pdf';
   import type { LangAvailable } from '$lib/types';
   const { lang }: { lang: LangAvailable } = $props();
 </script>
@@ -33,6 +33,15 @@
   >
     ↓ ATS-optimized version
   </button>
+  {#if lang === 'en'}
+    <button
+      type="button"
+      onclick={downloadCVAtsTV}
+      class="text-outline-variant font-label text-[9px] tracking-widest hover:text-secondary transition-colors uppercase opacity-50 hover:opacity-100"
+    >
+      ↓ Connected TV / OTT CV (ATS)
+    </button>
+  {/if}
 
   <p class="text-primary font-label text-[10px] tracking-widest opacity-50">
     © {new Date().getFullYear()} Michele Scarpa

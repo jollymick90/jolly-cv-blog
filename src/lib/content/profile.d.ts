@@ -28,13 +28,22 @@ export interface ProfileCoreArea {
   description: string;
 }
 
-export interface ProfileExperience {
+export interface ProfileExperienceCommon {
   id: string;
+  slug: string;
+  startDate: string;
+  endDate: string | null;
+  current: boolean;
   period: string;
-  label: string;
   company: string;
-  role?: string;
+  role: string;
+  tags: string[];
+}
+
+export interface ProfileExperience extends ProfileExperienceCommon {
   description: string;
+  bullets: string[];
+  metrics: string[];
 }
 
 export interface ProfileCommunityEntry {

@@ -1,36 +1,48 @@
 {
   "name": "Michele Scarpa",
-  "role": "Senior Software Engineer & Solution Builder",
-  "bio": "Senior Software Engineer with 10+ years of experience building digital products across web, mobile, and connected devices. I combine component-based frontend architecture—especially React—with performance engineering, from Core Web Vitals and rendering profiling to Samsung Tizen OS, embedded Android, and constrained WebViews, alongside broader experience in GIS and AI-enabled systems.",
+  "role": "Senior Software Engineer | Front-End, Connected TV & OTT Solutions",
+  "bio": "Senior Software Engineer with 10+ years of experience building digital products across web, mobile, and connected devices. I combine component based frontend architecture especially React with performance engineering, from Core Web Vitals and rendering profiling to Samsung Tizen OS, embedded Android, and constrained WebViews, alongside broader experience in GIS and AI-enabled systems.",
   "experiences": [
     {
-      "id": "structural-tech-current",
-      "period": "2026–Present",
-      "label": "CURRENT",
-      "company": "Engineering Software (Structural Tech)",
-      "role": "Senior Frontend & Backend Engineer",
-      "description": "Driving full-stack architecture in a cross-functional, international engineering environment (English-first). Collaborating closely with domain specialists (civil & structural engineers) to translate complex physical monitoring requirements into modular Svelte web applications and robust backend services. Architecting access-controlled file workflows (S3, Keycloak, MariaDB), designing OpenAPI contracts, and leading rigorous QA across distributed micro-interfaces."
+      "id": "structural-tech-2026",
+      "description": "Driving full-stack architecture in a cross-functional, international engineering environment operating entirely in English. Translating complex industrial monitoring requirements into scalable digital products while protecting client-specific and proprietary implementation details.",
+      "bullets": [
+        "Collaborate across borders with software engineers, civil and structural engineers, product designers, and domain specialists; write technical documentation, RFCs, and issues in English.",
+        "Build modular SvelteKit web applications and robust backend services around well-defined REST and OpenAPI contracts.",
+        "Architect access-controlled file workflows with AWS S3, Keycloak, and MariaDB across distributed micro-interfaces.",
+        "Integrate asynchronous services through RabbitMQ and apply k6 performance testing and Terraform-based infrastructure practices."
+      ],
+      "metrics": []
     },
     {
       "id": "almaviva-2022",
-      "period": "2022–2025",
-      "label": "GIS LEAD",
-      "company": "Almaviva",
-      "description": "Architected geospatial systems for Public Administration handling 5M+ spatial records with <200ms response times. Led migration from Angular to React/GraphQL across enterprise codebases."
+      "description": "Led full-stack delivery of enterprise geospatial applications for Public Administration, from solution design and frontend architecture to production deployment.",
+      "bullets": [
+        "Designed React and Angular interfaces backed by REST and GraphQL services, with reusable components and role-based access.",
+        "Profiled and optimized data-heavy GIS workflows handling more than 5 million spatial records with sub-200 ms response times.",
+        "Mentored junior engineers through code reviews, pairing, and cross-functional delivery with backend, QA, and product teams."
+      ],
+      "metrics": ["5M+ geospatial records", "Sub-200 ms response times"]
     },
     {
       "id": "viasat-greenext-2021",
-      "period": "2021–2022",
-      "label": "FULLSTACK",
-      "company": "Viasat - Greenext Technologies",
-      "description": "Developed web and mobile solutions for fleet management and environmental monitoring. Built cross-platform interfaces integrating real-time geospatial data feeds."
+      "description": "Developed web and mobile interfaces for fleet management and environmental monitoring in a cross-platform product environment.",
+      "bullets": [
+        "Built React and Angular applications within an Nx monorepo and integrated GraphQL services for operational workflows.",
+        "Developed reusable data-rich components with Kendo UI and Syncfusion while contributing across the delivery lifecycle."
+      ],
+      "metrics": []
     },
     {
       "id": "red-v",
-      "period": "2015–2021",
-      "label": "FULLSTACK",
-      "company": "Red-V / Ennova Research",
-      "description": "Engineered a Digital Signage and Connected TV ecosystem for 500+ active professional installations, including Samsung Tizen OS players, constrained WebViews, embedded Android, and supporting web platforms."
+      "description": "Designed and maintained a Digital Signage and Connected TV player ecosystem deployed across more than 500 professional retail and public-transport installations.",
+      "bullets": [
+        "Delivered 10-foot web experiences on Samsung Tizen OS professional displays, constrained WebViews, and embedded Android devices.",
+        "Managed memory and resource lifecycles for continuous 24/7 playback, preventing progressive slowdown and memory leaks.",
+        "Implemented offline-first media delivery with asynchronous synchronization, local asset caching, and playback validation.",
+        "Profiled DOM updates, playback transitions, and rendering timing to reduce frame drops on limited-CPU hardware."
+      ],
+      "metrics": ["500+ active installations", "24/7 continuous playback"]
     }
   ],
   "coreAreas": [

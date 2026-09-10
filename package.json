@@ -8,6 +8,7 @@
 		"dev": "vite dev",
 		"build": "vite build",
 		"preview": "vite preview",
+		"test:print": "node --test --test-concurrency=1 tests/profile-experience-data.test.mjs tests/print-routes.test.mjs",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"format": "prettier --write .",
@@ -48,6 +49,7 @@
 		"html2pdf.js": "^0.9.0",
 		"lucide-svelte": "^1.0.1",
 		"puppeteer": "^24.10.2",
+		"puppeteer-core": "^24.10.2",
 		"svelte-preprocess": "^6.0.3",
 		"sveltekit-i18n": "^2.4.2",
 		"three": "^0.177.0"

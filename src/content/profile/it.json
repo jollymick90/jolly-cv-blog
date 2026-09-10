@@ -4,32 +4,45 @@
   "bio": "Senior Software Engineer con oltre 10 anni di esperienza nello sviluppo di prodotti digitali per web, mobile e dispositivi connessi. Unisco architetture frontend a componenti—con particolare esperienza in React—e performance engineering: Core Web Vitals, profiling del rendering, Samsung Tizen OS, Android embedded e WebView su hardware a risorse limitate, oltre a sistemi GIS e soluzioni abilitate dall’AI.",
   "experiences": [
     {
-      "id": "startup-2026",
-      "period": "2026",
-      "label": "CURRENT",
-      "company": "Startup Engineer",
-      "description": "Sviluppo di infrastrutture cloud su AWS tramite Terraform. Performance testing avanzato con k6. Integrazione completa di chatbot vocali basati su OpenAI per migliorare l'esperienza B2C."
+      "id": "structural-tech-2026",
+      "description": "Guida dell'architettura full-stack in un ambiente ingegneristico internazionale e interdisciplinare, operativo interamente in inglese. Traduzione di requisiti complessi di monitoraggio industriale in prodotti digitali scalabili, tutelando i dettagli implementativi proprietari.",
+      "bullets": [
+        "Collaborazione cross-border con software engineer, ingegneri civili e strutturali, product designer e specialisti di dominio; documentazione tecnica, RFC e issue in inglese.",
+        "Sviluppo di applicazioni web modulari in SvelteKit e servizi backend robusti basati su contratti REST e OpenAPI.",
+        "Progettazione di workflow documentali con controllo degli accessi tramite AWS S3, Keycloak e MariaDB su micro-interfacce distribuite.",
+        "Integrazione di servizi asincroni con RabbitMQ e adozione di performance test k6 e infrastruttura gestita con Terraform."
+      ],
+      "metrics": []
     },
     {
       "id": "almaviva-2022",
-      "period": "2022–2025",
-      "label": "GIS LEAD",
-      "company": "Almaviva",
-      "description": "Architettura di sistemi geospaziali per la Pubblica Amministrazione con oltre 5 milioni di record e tempi di risposta inferiori a 200ms. Guida della migrazione da Angular a React/GraphQL su codebase enterprise."
+      "description": "Guida della delivery full-stack di applicazioni geospaziali enterprise per la Pubblica Amministrazione, dal solution design e dall'architettura frontend fino al rilascio in produzione.",
+      "bullets": [
+        "Progettazione di interfacce React e Angular supportate da servizi REST e GraphQL, componenti riutilizzabili e accesso basato sui ruoli.",
+        "Profilazione e ottimizzazione di workflow GIS con oltre 5 milioni di record spaziali e tempi di risposta inferiori a 200 ms.",
+        "Mentoring di sviluppatori junior tramite code review, pairing e collaborazione con backend, QA e product."
+      ],
+      "metrics": ["Oltre 5 milioni di record geospaziali", "Tempi di risposta inferiori a 200 ms"]
     },
     {
       "id": "viasat-greenext-2021",
-      "period": "2021–2022",
-      "label": "FULLSTACK",
-      "company": "Viasat - Greenext Technologies",
-      "description": "Sviluppo di soluzioni web e mobile per fleet management e monitoraggio ambientale. Interfacce cross-platform con integrazione di feed geospaziali in tempo reale."
+      "description": "Sviluppo di interfacce web e mobile per fleet management e monitoraggio ambientale in un contesto di prodotto cross-platform.",
+      "bullets": [
+        "Sviluppo di applicazioni React e Angular in un monorepo Nx e integrazione di servizi GraphQL per workflow operativi.",
+        "Realizzazione di componenti riutilizzabili e data-rich con Kendo UI e Syncfusion lungo l'intero ciclo di delivery."
+      ],
+      "metrics": []
     },
     {
       "id": "red-v",
-      "period": "2015–2021",
-      "label": "FULLSTACK",
-      "company": "Red-V / Ennova Research",
-      "description": "Sviluppo di un ecosistema Digital Signage e Connected TV per oltre 500 installazioni professionali, inclusi player Samsung Tizen OS, WebView su hardware limitato, Android embedded e piattaforme web di supporto."
+      "description": "Progettazione e manutenzione di un ecosistema player Digital Signage e Connected TV distribuito su oltre 500 installazioni professionali nei settori retail e trasporti.",
+      "bullets": [
+        "Sviluppo di esperienze web 10-foot su monitor professionali Samsung Tizen OS, WebView limitate e dispositivi Android embedded.",
+        "Gestione della memoria e del ciclo di vita delle risorse per playback continuativo H24, prevenendo rallentamenti progressivi e memory leak.",
+        "Distribuzione media offline-first con sincronizzazione asincrona, caching locale degli asset e validazione del playback.",
+        "Profilazione degli aggiornamenti DOM, delle transizioni e dei tempi di rendering per ridurre i frame drop su CPU limitate."
+      ],
+      "metrics": ["Oltre 500 installazioni attive", "Playback continuativo H24"]
     }
   ],
   "coreAreas": [
