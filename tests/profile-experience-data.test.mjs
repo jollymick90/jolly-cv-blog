@@ -4,6 +4,12 @@ import test from 'node:test';
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
 
+test('the English profile uses a neutral institutional headline', () => {
+  const english = readJson('../src/content/profile/en.json');
+
+  assert.equal(english.role, 'Senior Software Engineer');
+});
+
 test('the shared profile defines structured experience metadata', () => {
   const common = readJson('../src/content/profile/common.json');
   const experience = common.experiences?.find(({ id }) => id === 'structural-tech-2026');
