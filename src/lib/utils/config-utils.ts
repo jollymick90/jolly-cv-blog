@@ -12,6 +12,7 @@ export function profileToResume(profile: Profile): IResume {
     presentation: profile.bio,
     contact: {
       email: profile.contact.email,
+      blog: profile.contact.blog,
       showPhone: true,
       phone: profile.contact.phone,
       address: {

@@ -7,9 +7,10 @@ export type SocialInfo = {
     enable?: boolean;
 }
 export type ContactData = {
-    showPhone: boolean;
-    phone: string;
-    email: string;
+  showPhone: boolean;
+  phone: string;
+  email: string;
+  blog: string;
     address: {
         showStreet?: boolean;
         street: string;

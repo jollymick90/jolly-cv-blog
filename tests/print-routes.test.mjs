@@ -54,9 +54,11 @@ for (const route of ['/en/print', '/en/print/full']) {
       assert.equal(result.backgroundColor, 'rgb(255, 255, 255)');
       assert.ok(result.visibleTextColors.every((color) => color === 'rgb(0, 0, 0)'));
       assert.doesNotMatch(result.text, /NaN|CURRENT,|GIS LEAD,/);
-      assert.match(result.text, /Senior Full-Stack Engineer/);
-      assert.match(result.text, /Structural Tech & Monitoring Platforms \(NDA\)/);
-      assert.match(result.text, /2026 – Present/);
+      assert.match(result.text, /Frontend Developer/);
+      assert.match(result.text, /CAEmate — Bolzano, Italy/);
+      assert.match(result.text, /June 2026 – Present/);
+      assert.match(result.text, /DonQ/);
+      assert.match(result.text, /michele-scarpa\.vercel\.app/);
       assert.match(result.text, /linkedin\.com\/in\/michele-scarpa-90-arco/);
       assert.match(result.text, /AWS Certified Developer - Associate/);
       assert.match(result.text, /Technologies: Samsung Tizen OS/);

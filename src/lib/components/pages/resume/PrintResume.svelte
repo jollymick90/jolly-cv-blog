@@ -25,6 +25,8 @@
         {#if index > 0}<span aria-hidden="true"> | </span>{/if}
         <a href={item.href}>{item.href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a>
       {/each}
+      <span aria-hidden="true"> | </span>
+      <a href={resume.contact.blog}>{resume.contact.blog.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a>
     </p>
   </header>
 

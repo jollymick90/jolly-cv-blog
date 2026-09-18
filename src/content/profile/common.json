@@ -4,7 +4,8 @@
     "phone": "+393483482541",
     "city": "Padova, Italy",
     "github": "https://github.com/jollymick90",
-    "linkedin": "https://linkedin.com/in/michele-scarpa-90-arco"
+    "linkedin": "https://linkedin.com/in/michele-scarpa-90-arco",
+    "blog": "https://michele-scarpa.vercel.app/"
   },
   "stack": [
     "TYPESCRIPT / JAVASCRIPT", "REACT / NEXT.JS", "SVELTE / SVELTEKIT",
@@ -19,25 +20,33 @@
   ],
   "experiences": [
     {
-      "id": "structural-tech-2026",
-      "slug": "structural-tech-monitoring",
-      "startDate": "2026-01-01",
+      "id": "caemate-2026",
+      "slug": "caemate-bolzano-relocation",
+      "startDate": "2026-06-01",
       "endDate": null,
       "current": true,
-      "period": "2026 – Present",
-      "role": "Senior Full-Stack Engineer",
-      "company": "Structural Tech & Monitoring Platforms (NDA)",
+      "period": "June 2026 – Present",
+      "role": "Frontend Developer",
+      "company": "CAEmate — Bolzano, Italy",
       "tags": [
-        "Svelte/SvelteKit",
+        "Svelte",
+        "JavaScript",
         "TypeScript",
-        "REST APIs & OpenAPI",
-        "AWS S3",
-        "Keycloak",
-        "MariaDB",
-        "RabbitMQ",
-        "k6 & Performance",
-        "Terraform"
+        "REST APIs",
+        "HTML/CSS",
+        "Git"
       ]
+    },
+    {
+      "id": "donq-2026",
+      "slug": "donq-ai-saas",
+      "startDate": "2026-01-01",
+      "endDate": "2026-04-30",
+      "current": false,
+      "period": "Jan 2026 – Apr 2026",
+      "role": "Senior Software Engineer & DevRel",
+      "company": "DonQ — AI/SaaS startup",
+      "tags": ["Cursor", "Claude Code", "Codex", "TypeScript"]
     },
     {
       "id": "almaviva-2022",

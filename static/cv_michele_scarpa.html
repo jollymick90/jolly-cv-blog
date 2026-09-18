@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Michele Scarpa</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #525659;
+            display: flex;
+            justify-content: center;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            display: flex;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .sidebar {
+            width: 33%;
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 40px 25px;
+            box-sizing: border-box;
+        }
+        .main {
+            width: 67%;
+            padding: 40px 35px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+            color: #334155;
+        }
+        /* Sidebar Styles */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            background-color: #cbd5e1;
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            display: block;
+            border: 4px solid #334155;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/7c/Profile_avatar_placeholder_large.png'); 
+            background-size: cover;
+            background-position: center;
+        }
+        .sidebar h1 {
+            font-size: 24px;
+            margin: 0 0 5px 0;
+            text-align: center;
+            font-weight: 700;
+        }
+        .sidebar h2 {
+            font-size: 14px;
+            margin: 0 0 30px 0;
+            text-align: center;
+            font-weight: 300;
+            color: #94a3b8;
+        }
+        .section-title-sidebar {
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #475569;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            margin-top: 30px;
+        }
+        .contact-item {
+            font-size: 12px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            line-height: 1.4;
+        }
+        .skill-category {
+            margin-bottom: 15px;
+        }
+        .skill-category-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #cbd5e1;
+            margin-bottom: 5px;
+        }
+        .skill-list {
+            font-size: 12px;
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+        .sidebar-item {
+            margin-bottom: 15px;
+        }
+        .sidebar-item-title {
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+        .sidebar-item-desc {
+            font-size: 12px;
+            color: #94a3b8;
+            line-height: 1.4;
+        }
+
+        /* Main Content Styles */
+        .header-main h1 {
+            font-size: 36px;
+            color: #0f172a;
+            margin: 0 0 5px 0;
+        }
+        .header-main h2 {
+            font-size: 18px;
+            color: #3b82f6;
+            margin: 0 0 20px 0;
+            font-weight: 600;
+        }
+        .summary {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .section-title-main {
+            font-size: 18px;
+            font-weight: 700;
+            color: #0f172a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+            margin-top: 30px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .achievement-card {
+            background-color: #f8fafc;
+            padding: 15px;
+            border-left: 4px solid #3b82f6;
+            border-radius: 4px;
+        }
+        .achievement-title {
+            font-weight: 700;
+            font-size: 14px;
+            color: #0f172a;
+            margin-bottom: 5px;
+        }
+        .achievement-desc {
+            font-size: 12px;
+            line-height: 1.4;
+        }
+        
+        .experience-item {
+            margin-bottom: 25px;
+        }
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        .exp-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        .exp-date {
+            font-size: 13px;
+            color: #64748b;
+            font-weight: 600;
+        }
+        .exp-company {
+            font-size: 14px;
+            font-weight: 600;
+            color: #3b82f6;
+            margin-bottom: 10px;
+        }
+        .exp-bullets {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+        .tech-tag {
+            background-color: #f1f5f9;
+            color: #475569;
+            font-size: 11px;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-weight: 600;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .speaking-item {
+            margin-bottom: 15px;
+        }
+        .speaking-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+        .speaking-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        .speaking-date {
+            font-size: 13px;
+            color: #64748b;
+        }
+        .speaking-desc {
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        
+        @media print {
+            body { background-color: white; }
+            .page { margin: 0; box-shadow: none; width: 100%; min-height: auto; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="profile-img"></div>
+            <h1>Michele Scarpa</h1>
+            <h2>Senior Software Engineer<br>& Solution Builder</h2>
+            
+            <div class="section-title-sidebar">CONTACTS</div>
+            <div class="contact-item">scarpa.michele.90@gmail.com</div>
+            <div class="contact-item">linkedin: michele-scarpa-90-arco</div>
+            <div class="contact-item">github: jollymick90</div>
+            <div class="contact-item">Padova, Italia</div>
+            <div class="contact-item">+39 348 348 2541</div>
+
+            <div class="section-title-sidebar">TECHNICAL SKILLS</div>
+            <div class="skill-category">
+                <div class="skill-category-title">Languages</div>
+                <div class="skill-list">TypeScript, JavaScript, Java, Kotlin</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Frontend</div>
+                <div class="skill-list">React, Angular, Vue, Svelte, HTML/CSS</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Backend</div>
+                <div class="skill-list">Spring Boot, Node.js, GraphQL</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">GIS</div>
+                <div class="skill-list">OpenLayers, Leaflet, GeoServer, PostGIS</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Cloud/DevOps</div>
+                <div class="skill-list">AWS, Docker, Kubernetes, Terraform</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">AI & Automation</div>
+                <div class="skill-list">n8n, Claude, AI, Cursor, k6</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Auth & API</div>
+                <div class="skill-list">Keycloak, WSO2, REST</div>
+            </div>
+
+            <div class="section-title-sidebar">CERTIFICATIONS</div>
+            <div class="sidebar-item">
+                <div class="sidebar-item-title">AWS Developer Associate</div>
+                <div class="sidebar-item-desc">Dic 2022</div>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-item-title">ISIPM Base - PM</div>
+                <div class="sidebar-item-desc">Apr 2022</div>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-item-title">Google Data Engineering</div>
+                <div class="sidebar-item-desc">Mar 2020</div>
+            </div>
+
+            <div class="section-title-sidebar">EDUCATION</div>
+            <div class="sidebar-item">
+                <div class="sidebar-item-title">B.Sc. Information Engineering</div>
+                <div class="sidebar-item-desc">Università di Padova - 2015</div>
+            </div>
+            <div class="sidebar-item">
+                <div class="sidebar-item-title">Electronics & Telecom Expert</div>
+                <div class="sidebar-item-desc">ITIS C. Zuccante - 2009</div>
+            </div>
+
+            <div class="section-title-sidebar">COMMUNITY</div>
+            <div class="sidebar-item">
+                <div class="sidebar-item-title">Co-Founder BacaroTech</div>
+                <div class="sidebar-item-desc">Tech community: YouTube, blog, hackathon, media partner eventi tech.</div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main">
+            <div class="header-main">
+                <h1>Michele Scarpa</h1>
+                <h2>Senior Software Engineer & Solution Builder</h2>
+            </div>
+            
+            <div class="summary">
+                10+ years architecting digital products. Specialized in GIS systems, AI automation, and legacy modernization. I combine engineering rigor with a rapid prototyping mindset consistently delivering complex solutions with high impact and measurable results.
+            </div>
+
+            <div class="section-title-main">KEY ACHIEVEMENTS</div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-title">+300% dev velocity</div>
+                    <div class="achievement-desc">AI-driven workflow - solo delivery of a 4-person team project, 100% TDD coverage.</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-title">5M+ geospatial records</div>
+                    <div class="achievement-desc">GIS systems for Public Administration with &lt;200ms response time.</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-title">500+ installations</div>
+                    <div class="achievement-desc">End-to-end IoT Digital Signage ecosystem, hardware-to-cloud.</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-title">AI Automation Expert</div>
+                    <div class="achievement-desc">Built agentic workflows with Claude, Cursor, n8n from scratch.</div>
+                </div>
+            </div>
+
+            <div class="section-title-main">EXPERIENCE</div>
+            
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">Senior Software Engineer & DevRel</div>
+                    <div class="exp-date">Gen 2026 - Apr 2026</div>
+                </div>
+                <div class="exp-company">Startup (AI/SaaS) - 10-person team</div>
+                <ul class="exp-bullets">
+                    <li>Delivered full AI decision engine solo with +300% velocity vs. baseline - TDD, 100% test coverage.</li>
+                    <li>Led performance testing with k6 on voice-AI coaching app; infrastructure with Terraform.</li>
+                    <li>Acted as DevRel: co-organized Google AI Built-In event with 3 GDG partners.</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">AI Agents</span>
+                    <span class="tech-tag">n8n</span>
+                    <span class="tech-tag">k6</span>
+                    <span class="tech-tag">Terraform</span>
+                    <span class="tech-tag">Cursor</span>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">Fullstack Developer</div>
+                    <div class="exp-date">Set 2022 - Gen 2026</div>
+                </div>
+                <div class="exp-company">Almaviva Digitaltec - IT Consulting</div>
+                <ul class="exp-bullets">
+                    <li>Led fullstack delivery of two critical enterprise projects for Public Administration (end-to-end).</li>
+                    <li>Architected GIS platform: 5M+ geospatial points, &lt;200ms latency, thousands of PA users.</li>
+                    <li>Mentored junior developers; obtained AWS Developer Associate certification.</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Angular</span>
+                    <span class="tech-tag">Spring Boot</span>
+                    <span class="tech-tag">PostGIS</span>
+                    <span class="tech-tag">GeoServer</span>
+                    <span class="tech-tag">Keycloak</span>
+                    <span class="tech-tag">AWS</span>
+                    <span class="tech-tag">Kubernetes</span>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">Front End Developer</div>
+                    <div class="exp-date">Set 2021 - Set 2022</div>
+                </div>
+                <div class="exp-company">Viasat Greenext Technologies</div>
+                <ul class="exp-bullets">
+                    <li>Built complex frontend apps in React & Angular (NX Monorepo) for fleet & waste management.</li>
+                    <li>Integrated .NET/C# backend via GraphQL; implemented advanced UI with KendoUI & Syncfusion.</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Angular</span>
+                    <span class="tech-tag">NX Monorepo</span>
+                    <span class="tech-tag">GraphQL</span>
+                    <span class="tech-tag">.NET/C#</span>
+                    <span class="tech-tag">Kendo UI</span>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="exp-header">
+                    <div class="exp-title">Junior / Mid Software Engineer</div>
+                    <div class="exp-date">Set 2015 - Set 2021</div>
+                </div>
+                <div class="exp-company">Red-V - Ennova Research</div>
+                <ul class="exp-bullets">
+                    <li>Built Digital Signage full-stack ecosystem: 500+ active installations (hardware to cloud).</li>
+                    <li>Developed real-time public transport map tracking system (Android + Web).</li>
+                    <li>Frontend: Vue.js, GIS/OpenLayers. Embedded clients for Tizen OS (Samsung/Toshiba).</li>
+                </ul>
+                <div class="tech-tags">
+                    <span class="tech-tag">Mobile</span>
+                    <span class="tech-tag">Android</span>
+                    <span class="tech-tag">React Native</span>
+                    <span class="tech-tag">Kotlin</span>
+                    <span class="tech-tag">Vue.js</span>
+                    <span class="tech-tag">Java</span>
+                    <span class="tech-tag">OpenLayers</span>
+                    <span class="tech-tag">Tizen OS</span>
+                    <span class="tech-tag">IoT</span>
+                </div>
+            </div>
+
+            <div class="section-title-main">SPEAKING & COMMUNITY</div>
+            
+            <div class="speaking-item">
+                <div class="speaking-header">
+                    <div class="speaking-title">GDG Venezia - AI Built-In</div>
+                    <div class="speaking-date">2026</div>
+                </div>
+                <div class="speaking-desc">Co-organized with 3 partners; DevRel & event management.</div>
+            </div>
+
+            <div class="speaking-item">
+                <div class="speaking-header">
+                    <div class="speaking-title">GDG DevFest Venezia</div>
+                    <div class="speaking-date">Nov 2024</div>
+                </div>
+                <div class="speaking-desc">Talk: "Frontend Roadmap: Beginning Dilemma" frameworks comparison for 200+ attendees.</div>
+            </div>
+
+            <div class="speaking-item">
+                <div class="speaking-header">
+                    <div class="speaking-title">GDG Padova / Treviso</div>
+                    <div class="speaking-date">2025</div>
+                </div>
+                <div class="speaking-desc">Talk: "Getting Started with Svelte: A Game-Changer for Web Developers".</div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

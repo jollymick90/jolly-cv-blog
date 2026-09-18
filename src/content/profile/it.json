@@ -4,13 +4,20 @@
   "bio": "Senior Software Engineer con oltre 10 anni di esperienza nello sviluppo di prodotti digitali per web, mobile e dispositivi connessi. Unisco architetture frontend a componenti—con particolare esperienza in React—e performance engineering: Core Web Vitals, profiling del rendering, Samsung Tizen OS, Android embedded e WebView su hardware a risorse limitate, oltre a sistemi GIS e soluzioni abilitate dall’AI.",
   "experiences": [
     {
-      "id": "structural-tech-2026",
-      "description": "Guida dell'architettura full-stack in un ambiente ingegneristico internazionale e interdisciplinare, operativo interamente in inglese. Traduzione di requisiti complessi di monitoraggio industriale in prodotti digitali scalabili, tutelando i dettagli implementativi proprietari.",
+      "id": "caemate-2026",
+      "description": "Sviluppo e manutenzione di funzionalità frontend per applicazioni web usando Svelte e JavaScript/TypeScript.",
       "bullets": [
-        "Collaborazione cross-border con software engineer, ingegneri civili e strutturali, product designer e specialisti di dominio; documentazione tecnica, RFC e issue in inglese.",
-        "Sviluppo di applicazioni web modulari in SvelteKit e servizi backend robusti basati su contratti REST e OpenAPI.",
-        "Progettazione di workflow documentali con controllo degli accessi tramite AWS S3, Keycloak e MariaDB su micro-interfacce distribuite.",
-        "Integrazione di servizi asincroni con RabbitMQ e adozione di performance test k6 e infrastruttura gestita con Terraform."
+        "Realizzazione di interfacce che integrano API REST e servizi backend esistenti.",
+        "Lavoro su interfacce data-heavy, form, permessi, gestione file e workflow ingegneristici.",
+        "Test e revisione delle modifiche frontend per garantire comportamento coerente ed evitare regressioni."
+      ],
+      "metrics": []
+    },
+    {
+      "id": "donq-2026",
+      "description": "Sviluppo di workflow assistiti dall'AI e condivisione di pratiche engineering come senior engineer e contributor DevRel.",
+      "bullets": [
+        "Utilizzo di Cursor, Claude Code e Codex per accelerare sviluppo TypeScript, test e comunicazione tecnica."
       ],
       "metrics": []
     },
@@ -71,8 +78,8 @@
     }
   ],
   "community": [
-    { "label": "FOUNDER", "title": "Co-founder, BacaroTech", "description": "Guida di una community tecnica e gestione media partnership per eventi nazionali. Aggregazione di expertise da molteplici professionisti del settore." },
-    { "label": "DEVREL", "title": "DevRel & GDG Speaker", "description": "Speaker abituale ai Google Developer Groups su SvelteKit, workflow agentici e metodologie Frontend avanzate." }
+    { "label": "FOUNDER", "title": "Co-founder, BacaroTech", "description": "Guida di una community tecnica e media partnership per eventi nazionali." },
+    { "label": "DEVREL", "title": "DevRel & GDG Speaker", "description": "Speaker su SvelteKit, workflow agentici e pratiche frontend." }
   ],
   "videos": [
     {

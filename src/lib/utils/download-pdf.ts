@@ -1,4 +1,7 @@
-export const CV_MAIN = '/cv_michele_scarpa-2026.pdf';
+export const CV_MAIN_EN = '/cv_michele_scarpa-2026-en.pdf';
+export const CV_MAIN_IT = '/cv_michele_scarpa-2026-it.pdf';
+/** Backwards-compatible default for callers that do not provide a language. */
+export const CV_MAIN = CV_MAIN_EN;
 export const CV_ATS  = '/cv_michele_scarpa_2026_ats.pdf';
 export const CV_OTT = '/cv-en-ott-michele-scarpa.pdf';
 export const CV_OTT_ATS = '/cv-en-ott-ats-michele-scarpa.pdf';
@@ -12,8 +15,14 @@ function triggerDownload(url: string, filename: string) {
     document.body.removeChild(link);
 }
 
-export function downloadCV() {
-    triggerDownload(CV_MAIN, 'Michele-Scarpa-CV-2026.pdf');
+export function downloadCV(lang = 'en') {
+    const isItalian = lang === 'it';
+    const url = isItalian ? CV_MAIN_IT : CV_MAIN_EN;
+    const filename = isItalian
+        ? 'cv_michele_scarpa-2026-it.pdf'
+        : 'cv_michele_scarpa-2026-en.pdf';
+
+    triggerDownload(url, filename);
 }
 
 export function downloadCVAts() {
@@ -25,6 +34,6 @@ export function downloadCVAtsTV() {
 }
 
 /** @deprecated use downloadCV() */
-export function downloadResumeLang(_lang: string, _mode: string) {
-    downloadCV();
+export function downloadResumeLang(lang: string, _mode: string) {
+    downloadCV(lang);
 }

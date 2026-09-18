@@ -6,6 +6,7 @@ export interface ProfileContact {
   city: string;
   github: string;
   linkedin: string;
+  blog: string;
 }
 
 export interface ProfileProject {

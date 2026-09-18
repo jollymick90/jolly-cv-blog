@@ -4,13 +4,20 @@
   "bio": "Senior Software Engineer with 10+ years of experience building digital products across web, mobile, and connected devices. I combine component based frontend architecture especially React with performance engineering, from Core Web Vitals and rendering profiling to Samsung Tizen OS, embedded Android, and constrained WebViews, alongside broader experience in GIS and AI-enabled systems.",
   "experiences": [
     {
-      "id": "structural-tech-2026",
-      "description": "Driving full-stack architecture in a cross-functional, international engineering environment operating entirely in English. Translating complex industrial monitoring requirements into scalable digital products while protecting client-specific and proprietary implementation details.",
+      "id": "caemate-2026",
+      "description": "Develop and maintain frontend features for web applications using Svelte and JavaScript/TypeScript.",
       "bullets": [
-        "Collaborate across borders with software engineers, civil and structural engineers, product designers, and domain specialists; write technical documentation, RFCs, and issues in English.",
-        "Build modular SvelteKit web applications and robust backend services around well-defined REST and OpenAPI contracts.",
-        "Architect access-controlled file workflows with AWS S3, Keycloak, and MariaDB across distributed micro-interfaces.",
-        "Integrate asynchronous services through RabbitMQ and apply k6 performance testing and Terraform-based infrastructure practices."
+        "Build user interfaces that integrate with REST APIs and existing backend services.",
+        "Work on data-heavy interfaces, forms, permissions, file management, and engineering workflows.",
+        "Test and review frontend changes to ensure consistent behavior and avoid regressions."
+      ],
+      "metrics": []
+    },
+    {
+      "id": "donq-2026",
+      "description": "Built AI-assisted delivery workflows and shared engineering practices as a senior engineer and DevRel contributor.",
+      "bullets": [
+        "Applied Cursor, Claude Code and Codex to accelerate TypeScript delivery, testing and technical communication."
       ],
       "metrics": []
     },
@@ -71,8 +78,8 @@
     }
   ],
   "community": [
-    { "label": "FOUNDER", "title": "Co-founder, BacaroTech", "description": "Leading a tech community and managing media partnerships for national events. Aggregating expertise across multiple industry professionals." },
-    { "label": "DEVREL", "title": "DevRel & GDG Speaker", "description": "Regular speaker at Google Developer Groups, sharing practices on SvelteKit, agentic workflows, and advanced Frontend methodologies." }
+    { "label": "FOUNDER", "title": "Co-founder, BacaroTech", "description": "Leading a tech community and media partnerships for national events." },
+    { "label": "DEVREL", "title": "DevRel & GDG Speaker", "description": "Regular speaker on SvelteKit, agentic workflows, and frontend practices." }
   ],
   "videos": [
     {
