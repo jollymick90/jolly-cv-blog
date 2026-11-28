@@ -2,6 +2,14 @@
 	const AGENT = 'agent-staging.infinito-italian-atelier.com';
 	const AGENT_URL = `https://${AGENT}`;
 	const IMG = '/guide/tailscale';
+	/** One nameserver entry per name: the agent and the staging ecommerce. */
+	const DOMAINS = [
+		AGENT,
+		'staging.infinito-italian-atelier.com',
+		'api-staging.infinito-italian-atelier.com',
+		'backoffice-staging.infinito-italian-atelier.com',
+		'media-staging.infinito-italian-atelier.com'
+	];
 </script>
 
 <svelte:head>
@@ -77,20 +85,24 @@
 			<ul>
 				<li><strong>Nameserver:</strong> l'indirizzo di infinito-prod che hai copiato (<code>100.…</code>).</li>
 				<li><strong>Restrict to domain:</strong> acceso.</li>
-				<li>
-					<strong>Domain:</strong>
-					<code class="copia">{AGENT}</code>
-				</li>
+				<li><strong>Domain:</strong> <code class="copia">{AGENT}</code></li>
 				<li><strong>Use with exit node:</strong> spento.</li>
 			</ul>
 			<p>Premi <strong>Save</strong>.</p>
+			<p>
+				<strong>Ripeti</strong> la stessa operazione per ognuno di questi nomi (stesso indirizzo, cambia
+				solo il dominio): sono cinque in tutto.
+			</p>
+			<ol class="domini">
+				{#each DOMAINS as d}<li><code class="copia">{d}</code></li>{/each}
+			</ol>
 			<figure>
 				<img src="{IMG}/5-dominio.webp" alt="La finestra Add nameserver con Restrict to domain acceso" loading="lazy" width="800" height="814" class="media" />
 				<figcaption>Con "Restrict to domain" acceso compare il campo Domain.</figcaption>
 			</figure>
 			<p class="nota">
 				Perché serve: il nome dell'agente, su internet, porta da un'altra parte. Questa regola dice ai
-				tuoi dispositivi di chiederlo al nostro server, e vale solo per quel nome.
+				tuoi dispositivi di chiederlo al nostro server, e vale solo per quei nomi.
 			</p>
 		</li>
 
@@ -259,6 +271,9 @@
 	}
 	ul {
 		padding-left: 1.2rem;
+	}
+	.domini li {
+		margin: 0.25rem 0;
 	}
 	.problemi {
 		background: var(--card);
